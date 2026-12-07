@@ -1,7 +1,6 @@
 ResNet-20 core report
 Version: 1.3.0
 Simulation: measured | xsim | 2022.2
-Simulation source: build/report_cache/sim-13320-108845315/snr
 
 === SNR (dB) ===
 stem                     16384 samples     61.15 dB
