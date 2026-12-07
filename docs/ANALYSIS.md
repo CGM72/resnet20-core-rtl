@@ -83,7 +83,7 @@ build/analysis/relu/
 단독 모듈의 자원은 통합 시 최적화 조건에 따라 달라질 수 있으므로 core 전체 자원은 core top의 보고서에서 확인합니다.
 OOC 결과의 판정 범위는 분석 대상과 적용된 제약입니다. 보드 전체 타이밍은 시스템 입출력·reset·추가 클럭까지 제약한 결과로 판정합니다.
 
-[버전별 100 MHz 실측 이미지와 비교표](../reports/README.md)
+[버전별 100 MHz 측정 결과와 비교표](../reports/README.md) · [1.3.0 코어 측정 리포트](../reports/v1.3.0/README.md)
 
 ## 4. SNR과 latency
 

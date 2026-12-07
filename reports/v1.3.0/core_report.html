@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ResNet-20 Core | Implementation Report</title>
+<style>
+:root { font: 14px/1.5 "Segoe UI", Arial, sans-serif; color: #18212b; background: #fff; }
+body { max-width: 1200px; margin: 26px auto; padding: 0 20px; }
+h1 { margin: 0; font-size: 23px; }
+.meta { color: #495465; margin: 4px 0 24px; }
+h2 { font-size: 16px; margin: 24px 0 14px; padding-bottom: 5px; border-bottom: 1px solid #c3c9d1; }
+.timing { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+h3 { margin: 0; font-size: 14px; border-bottom: 1px solid #c3c9d1; padding-bottom: 4px; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.metrics th, .metrics td { padding: 5px 3px; }
+.metrics th { text-align: left; font-weight: 400; }
+.metrics td { text-align: right; white-space: nowrap; }
+.metrics tr:first-child td { color: #194ca4; font-weight: 600; }
+.status { font-weight: 600; }
+.met { color: #206344; }
+.violated, .metrics tr:first-child td.violated { color: #a32121; }
+.na { color: #576373; }
+.resource-wrap { overflow-x: auto; }
+.resources th, .resources td { border: 1px solid #c3c9d1; padding: 7px 11px; text-align: right; }
+.resources thead { background: #e9edf2; }
+.resources thead small { display: block; font-weight: normal; color: #495465; }
+.resources tbody { background: #e7efff; }
+.resources th:first-child { text-align: left; }
+.source { margin-top: 22px; font-size: 12px; color: #495465; overflow-wrap: anywhere; }
+@media (max-width: 740px) { .timing { grid-template-columns: 1fr; } }
+@media print { body { margin: 0; } .timing { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+</style>
+</head>
+<body>
+<h1>ResNet-20 Core Implementation Report</h1>
+<p class='meta'>v1.3.0 &middot; xc7z020clg484-1 &middot; Vivado 2022.2 &middot; 10.0 ns target &middot; Post-route</p>
+<h2>Design Timing Summary</h2>
+<div class='timing'>
+<section><h3>Setup</h3><table class='metrics'><tbody><tr><th scope='row'>Worst Negative Slack (WNS)</th><td class='met'>2.767 ns</td></tr><tr><th scope='row'>Total Negative Slack (TNS)</th><td class='met'>0.000 ns</td></tr><tr><th scope='row'>Number of Failing Endpoints</th><td class='met'>0 </td></tr><tr><th scope='row'>Total Number of Endpoints</th><td class='met'>1126 </td></tr><tr><th scope='row'>Status</th><td class='status met'>MET</td></tr></tbody></table></section>
+<section><h3>Hold</h3><table class='metrics'><tbody><tr><th scope='row'>Worst Hold Slack (WHS)</th><td class='met'>0.124 ns</td></tr><tr><th scope='row'>Total Hold Slack (THS)</th><td class='met'>0.000 ns</td></tr><tr><th scope='row'>Number of Failing Endpoints</th><td class='met'>0 </td></tr><tr><th scope='row'>Total Number of Endpoints</th><td class='met'>1126 </td></tr><tr><th scope='row'>Status</th><td class='status met'>MET</td></tr></tbody></table></section>
+<section><h3>Pulse Width</h3><table class='metrics'><tbody><tr><th scope='row'>Worst Pulse Width Slack (WPWS)</th><td class='met'>3.750 ns</td></tr><tr><th scope='row'>Total Pulse Width Negative Slack (TPWS)</th><td class='met'>0.000 ns</td></tr><tr><th scope='row'>Number of Failing Endpoints</th><td class='met'>0 </td></tr><tr><th scope='row'>Total Number of Endpoints</th><td class='met'>568 </td></tr><tr><th scope='row'>Status</th><td class='status met'>MET</td></tr></tbody></table></section>
+</div>
+<h2>Utilization</h2><div class='resource-wrap'><table class='resources'><thead><tr><th scope="col">Name</th><th scope='col'>Slice LUTs<small>(53200)</small></th><th scope='col'>Slice Registers<small>(106400)</small></th><th scope='col'>Slice<small>(13300)</small></th><th scope='col'>LUT as Logic<small>(53200)</small></th><th scope='col'>Block RAM Tile<small>(140)</small></th><th scope='col'>DSPs<small>(220)</small></th></tr></thead><tbody><tr><th scope="row">core</th><td>610</td><td>544</td><td>235</td><td>598</td><td>0</td><td>1</td></tr><tr><th scope="row">Utilization</th><td>1.15%</td><td>0.51%</td><td>1.77%</td><td>1.12%</td><td>0.00%</td><td>0.45%</td></tr></tbody></table></div>
+<p class='source'>Vivado analysis folder: build/analysis/core/run_20261207_125924</p>
+</body></html>
