@@ -1,0 +1,55 @@
+ResNet-20 core report
+Version: 1.3.0
+Simulation: measured | xsim | 2022.2
+
+=== SNR (dB) ===
+stem                     16384 samples     61.15 dB
+layer1.0.conv1           16384 samples     60.03 dB
+layer1.0.conv2           16384 samples     61.12 dB
+layer1.1.conv1           16384 samples     58.77 dB
+layer1.1.conv2           16384 samples     61.49 dB
+layer1.2.conv1           16384 samples     59.72 dB
+layer1.2.conv2           16384 samples     61.70 dB
+layer2.0.projection       8192 samples     56.53 dB
+layer2.0.conv1            8192 samples     59.27 dB
+layer2.0.conv2            8192 samples     58.04 dB
+layer2.1.conv1            8192 samples     53.24 dB
+layer2.1.conv2            8192 samples     56.77 dB
+layer2.2.conv1            8192 samples     50.99 dB
+layer2.2.conv2            8192 samples     55.72 dB
+layer3.0.projection       4096 samples     50.65 dB
+layer3.0.conv1            4096 samples     53.46 dB
+layer3.0.conv2            4096 samples     51.67 dB
+layer3.1.conv1            4096 samples     49.41 dB
+layer3.1.conv2            4096 samples     49.97 dB
+layer3.2.conv1            4096 samples     46.90 dB
+layer3.2.conv2              64 samples     56.87 dB
+fc                          10 samples     54.12 dB
+logits                      10 samples     54.12 dB
+
+=== Latency (ns and cycles) ===
+# Input acceptance to final output sampling (rising edges)
+layer first_input_cycle last_output_cycle latency_ns latency_cycles
+stem 67 442449 4423820 442382
+layer1.0.conv1 442452 2801762 23593100 2359310
+layer1.0.conv2 2801765 5177458 23756930 2375693
+layer1.1.conv1 5177462 7536772 23593100 2359310
+layer1.1.conv2 7536775 9912468 23756930 2375693
+layer1.2.conv1 9912472 12271782 23593100 2359310
+layer1.2.conv2 12271785 14647478 23756930 2375693
+layer2.0.projection 14647482 14778568 1310860 131086
+layer2.0.conv1 14778571 15958233 11796620 1179662
+layer2.0.conv2 15958236 18325737 23675010 2367501
+layer2.1.conv1 18325741 20685051 23593100 2359310
+layer2.1.conv2 20685054 23052555 23675010 2367501
+layer2.2.conv1 23052559 25411869 23593100 2359310
+layer2.2.conv2 25411872 27779373 23675010 2367501
+layer3.0.projection 27779377 27910463 1310860 131086
+layer3.0.conv1 27910466 29090128 11796620 1179662
+layer3.0.conv2 29090131 31453536 23634050 2363405
+layer3.1.conv1 31453540 33812850 23593100 2359310
+layer3.1.conv2 33812853 36176258 23634050 2363405
+layer3.2.conv1 36176262 38535572 23593100 2359310
+layer3.2.conv2 38535575 40898980 23634050 2363405
+fc 40898984 40899638 6540 654
+inference 67 40899638 408995710 40899571

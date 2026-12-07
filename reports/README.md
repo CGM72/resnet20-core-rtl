@@ -7,6 +7,7 @@
 3. [자원 비교: 단독 top 기준](#3-자원-비교-단독-top-기준)
 4. [판정과 비교 범위](#4-판정과-비교-범위)
 5. [자료 출처](#5-자료-출처)
+6. [1.3.0 코어 측정 결과](#6-130-코어-측정-결과)
 
 현재 버전에서 타이밍·Utilization은 `core_report.html`에 저장합니다. SNR·latency는 별도 시뮬레이션으로 저장합니다. [실행 가이드](../docs/GUIDE.md#3-타이밍utilization-보고서)
 
@@ -79,3 +80,17 @@ FF는 Slice Registers입니다. `—`는 이미지에 열이 보이지 않아 �
 - [measurements.json](measurements.json): 전사한 수치, 자료 범위, 원본 ZIP/이미지 SHA-256. null은 미표시/미확인 값입니다.
 
 다음 측정에서는 실행 폴더의 원본 `.rpt`, `clock.xdc`, `run_info.tcldict`, `sources/`도 함께 보관하면 실행 조건과 실제 RTL을 대조할 수 있습니다.
+
+## 6. 1.3.0 코어 측정 결과
+
+[1.3.0 상세 리포트](v1.3.0/README.md)에 Vivado 구현 결과와 XSim 시뮬레이션 결과를 수록했습니다. 코어의 10 ns OOC post-route 결과에서 Setup·Hold·Pulse Width 조건을 모두 충족했습니다. 최종 로짓 SNR은 **54.12 dB**, 전체 추론 지연은 **40,899,571클럭(408.995710 ms)**입니다.
+
+| core 비교 항목 | 1.1.0 | 1.3.0 |
+|---|---:|---:|
+| WNS (ns) | +2.716 | +2.767 |
+| WHS (ns) | +0.085 | +0.124 |
+| WPWS (ns) | +3.750 | +3.750 |
+| Slice LUTs | 609 | 610 |
+| Slice Registers | 544 | 544 |
+| Slices | 245 | 235 |
+| DSPs | 1 | 1 |
